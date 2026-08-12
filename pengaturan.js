@@ -8,6 +8,6 @@ const CONFIG_APP = {
     namaVendor: "Mathewgoclient",
 
     // 2. Google Drive API Key (Penting agar galeri bisa memuat foto)
-    googleApiKey: "AIzaSyAZczbLeVTXl-QKqLDJFWQLCd-lW9jqqxo",
-    whatsappAdmin: "62821000000000" // <-- TAMBAHKAN BARIS INI (Ganti dengan nomor WA admin)
+    googleApiKey: "AIzaSyBQo7IZ4ZeQ8kd9XHDQC94SGW6r1UweRtQ",
+    whatsappAdmin: "628116502436" // <-- TAMBAHKAN BARIS INI (Ganti dengan nomor WA admin)
 };
